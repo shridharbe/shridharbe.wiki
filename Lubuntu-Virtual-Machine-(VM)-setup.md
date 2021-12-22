@@ -1,5 +1,13 @@
+## Option 1 -  Auto-Mount through Virtual Box Manager:
+In case we enabled auto-mounting on creating a shared folder from the Virtual Box Manager those shared folders will automatically be mounted in the guest with mount point /media/sf_<name_of_folder>. To have access to these folders users in the guest need to be a member of the group vboxsf.
 
-## Access to shared folders in Virtual Box:
+`sudo usermod -aG vboxsf userName`
+
+**Note: The guest will need to restart to have the new group added.**
+
+Source and further reading: [Virtual Box User Manual](https://www.virtualbox.org/manual/ch04.html#sharedfolders)
+
+## Option 2 - Access to shared folders in Virtual Box:
 
 By default, VirtualBox shared folders are created with read/write permission for the guest. This can be done from the command line on the host with:
 
@@ -13,10 +21,3 @@ Use the --transient option if you only want the shares to appear in the present 
 
 Of course, we can also use different mount options to mount as read/only or mount with read access only to root.
 
-### Auto-Mount through Virtual Box Manager:
-In case we enabled auto-mounting on creating a shared folder from the Virtual Box Manager those shared folders will automatically be mounted in the guest with mount point /media/sf_<name_of_folder>. To have access to these folders users in the guest need to be a member of the group vboxsf.
-
-`sudo usermod -aG vboxsf userName`
-The guest will need to restart to have the new group added.
-
-Source and further reading: [Virtual Box User Manual](https://www.virtualbox.org/manual/ch04.html#sharedfolders)
