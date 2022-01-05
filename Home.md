@@ -1,4 +1,4 @@
-Welcome to the shridhar wiki page!
+Welcome to the Shridhar's wiki page!
 
 [Docker](https://github.com/shridharbe/shridharbe/wiki/Docker)
 
