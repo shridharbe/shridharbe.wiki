@@ -10,3 +10,11 @@
 ### Start a container and connect to localhost:
 
 `docker run -dp 8080:8080 --network="host" camunda/camunda-bpm-platform:latest`
+
+
+## Build custom docker image:
+
+Dockerfile
+`FROM camunda/camunda-bpm-platform:latest`
+`COPY lib/ojdbc8-19.3.0.0.jar /camunda/lib`
+`COPY conf/bpm-platform.xml /camunda/conf`
