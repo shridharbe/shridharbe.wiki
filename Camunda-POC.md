@@ -1,6 +1,6 @@
 ### Stick session configuration for camunda webapp to work during scaling:
 
-![Rancher screenshot](https://drive.google.com/file/d/1wppmDozBaFbIxaV0FxQ-7S33nBqWPa5v/view?usp=sharing)
+[Rancher screenshot with ingress sticky session config](https://drive.google.com/file/d/1wppmDozBaFbIxaV0FxQ-7S33nBqWPa5v/view?usp=sharing)
 
 
 
