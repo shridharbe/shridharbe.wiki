@@ -21,3 +21,7 @@ Use the --transient option if you only want the shares to appear in the present 
 
 Of course, we can also use different mount options to mount as read/only or mount with read access only to root.
 
+
+## Install eclipse
+
+https://linuxize.com/post/how-to-install-the-latest-eclipse-ide-on-ubuntu-18-04/
