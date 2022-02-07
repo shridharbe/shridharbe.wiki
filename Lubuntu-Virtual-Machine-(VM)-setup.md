@@ -29,3 +29,7 @@ https://linuxize.com/post/how-to-install-the-latest-eclipse-ide-on-ubuntu-18-04/
 ## Set default java on VM
 
 https://computingforgeeks.com/how-to-set-default-java-version-on-ubuntu-debian/
+
+## Install maven and setup path variables
+
+https://linuxize.com/post/how-to-install-apache-maven-on-ubuntu-20-04/
