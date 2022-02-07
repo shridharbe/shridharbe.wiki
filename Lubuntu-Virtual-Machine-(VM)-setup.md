@@ -25,3 +25,7 @@ Of course, we can also use different mount options to mount as read/only or moun
 ## Install eclipse
 
 https://linuxize.com/post/how-to-install-the-latest-eclipse-ide-on-ubuntu-18-04/
+
+## Set default java on VM
+
+https://computingforgeeks.com/how-to-set-default-java-version-on-ubuntu-debian/
