@@ -33,3 +33,7 @@ https://computingforgeeks.com/how-to-set-default-java-version-on-ubuntu-debian/
 ## Install maven and setup path variables
 
 https://linuxize.com/post/how-to-install-apache-maven-on-ubuntu-20-04/
+
+### Install zsh and Oh-my-Zsh
+
+https://vitux.com/ubuntu-zsh-shell/
