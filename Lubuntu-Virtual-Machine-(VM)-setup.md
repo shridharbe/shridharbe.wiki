@@ -37,3 +37,7 @@ https://linuxize.com/post/how-to-install-apache-maven-on-ubuntu-20-04/
 ## Install zsh and Oh-my-Zsh
 
 https://vitux.com/ubuntu-zsh-shell/
+
+## Create Desktop shortcuts
+
+https://linuxconfig.org/how-to-create-desktop-shortcut-launcher-on-ubuntu-18-04-bionic-beaver-linux
