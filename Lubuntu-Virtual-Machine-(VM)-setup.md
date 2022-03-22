@@ -41,3 +41,9 @@ https://vitux.com/ubuntu-zsh-shell/
 ## Create Desktop shortcuts
 
 https://linuxconfig.org/how-to-create-desktop-shortcut-launcher-on-ubuntu-18-04-bionic-beaver-linux
+
+## Powershell command to keep windows active
+
+ `$WShell = New-Object -Com "Wscript.Shell"`
+
+ `while (1) {$WShell.SendKeys("{SCROLLLOCK}"); sleep 60}`
