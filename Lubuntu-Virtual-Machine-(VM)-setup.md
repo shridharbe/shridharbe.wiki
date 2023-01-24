@@ -50,4 +50,4 @@ https://linuxconfig.org/how-to-create-desktop-shortcut-launcher-on-ubuntu-18-04-
 
 
 ## set the custom resolution to ubuntu
-![image](https://user-images.githubusercontent.com/13967360/214354730-a4811975-d1a6-421b-919b-51824f1dbb26.png)
+https://ubuntuhandbook.org/index.php/2017/04/custom-screen-resolution-ubuntu-desktop/
