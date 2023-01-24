@@ -49,5 +49,5 @@ https://linuxconfig.org/how-to-create-desktop-shortcut-launcher-on-ubuntu-18-04-
  `while (1) {$WShell.SendKeys("{SCROLLLOCK}"); sleep 60}`
 
 
-## set the custom resolution to ubuntu
+## Set custom resolution in Ubuntu
 https://ubuntuhandbook.org/index.php/2017/04/custom-screen-resolution-ubuntu-desktop/
